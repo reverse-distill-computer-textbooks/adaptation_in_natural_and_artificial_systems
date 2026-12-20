@@ -1,0 +1,15 @@
+# Chapter index
+
+- [Adaptation in Natural and Artificial Systems](README.md)
+- [1. The general setting](ch01.md)
+- [2. A framework for adaptive plans](ch02.md)
+- [3. Illustrations of adaptive problems](ch03.md)
+- [4. Schemata](ch04.md)
+- [5. Allocating trials under uncertainty](ch05.md)
+- [6. Reproduction rules and variation operators](ch06.md)
+- [7. Robustness of reproductive search](ch07.md)
+- [8. Adapting the encoding](ch08.md)
+- [9. Taking stock of adaptive search](ch09.md)
+- [10. The 1992 retrospective and outlook](ch10.md)
+- [Runnable examples](examples.md)
+- [Sources and edition notes](REFERENCES.md)

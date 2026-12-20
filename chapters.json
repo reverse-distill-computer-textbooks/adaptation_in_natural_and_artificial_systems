@@ -1,0 +1,67 @@
+[
+  {
+    "file": "README.md",
+    "title": "Adaptation in Natural and Artificial Systems",
+    "part": "Overview"
+  },
+  {
+    "file": "ch01.md",
+    "title": "1. The general setting",
+    "part": "Adaptive frameworks"
+  },
+  {
+    "file": "ch02.md",
+    "title": "2. A framework for adaptive plans",
+    "part": "Adaptive frameworks"
+  },
+  {
+    "file": "ch03.md",
+    "title": "3. Illustrations of adaptive problems",
+    "part": "Adaptive frameworks"
+  },
+  {
+    "file": "ch04.md",
+    "title": "4. Schemata",
+    "part": "Adaptive frameworks"
+  },
+  {
+    "file": "ch05.md",
+    "title": "5. Allocating trials under uncertainty",
+    "part": "Plans and representations"
+  },
+  {
+    "file": "ch06.md",
+    "title": "6. Reproduction rules and variation operators",
+    "part": "Plans and representations"
+  },
+  {
+    "file": "ch07.md",
+    "title": "7. Robustness of reproductive search",
+    "part": "Plans and representations"
+  },
+  {
+    "file": "ch08.md",
+    "title": "8. Adapting the encoding",
+    "part": "Plans and representations"
+  },
+  {
+    "file": "ch09.md",
+    "title": "9. Taking stock of adaptive search",
+    "part": "Plans and representations"
+  },
+  {
+    "file": "ch10.md",
+    "title": "10. The 1992 retrospective and outlook",
+    "part": "Plans and representations"
+  },
+  {
+    "file": "examples.md",
+    "title": "Runnable examples",
+    "part": "Companions"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Sources and edition notes",
+    "part": "Companions"
+  }
+]
